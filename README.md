@@ -1,12 +1,12 @@
-# Hi there! 👋
+# Hi there!
 
 I'm a Computer Science and Engineering graduate from BRAC University, based in Dhaka, Bangladesh. I'm interested about security, robotics, full-stack development, and computer graphics — and I'm currently open to new opportunities.
 
 ## About Me
-- 📍 Location: Dhaka, Bangladesh 🇧🇩
-- 🎓 Education: BSc in Computer Science & Engineering, BRAC University (Feb 2026)
-- 🔬 Thesis: Multithreading for obfuscating code against dynamic analysis and reverse engineering
-- 💼 Status: Open to Opportunities ✅
+-  Location: Dhaka, Bangladesh 🇧🇩
+-  Education: BSc in Computer Science & Engineering, BRAC University (Feb 2026)
+-  Thesis: Multithreading for obfuscating code against dynamic analysis and reverse engineering
+-  Status: Open to Opportunities ✅
 
 ## Skills
 
@@ -52,8 +52,8 @@ I'm a Computer Science and Engineering graduate from BRAC University, based in D
 * 🥇 **Gold Medal** — World Innovation Competition & Exhibition (WICE), Malaysia · 2023
 * 🥇 **1st Place** — DRMC International Tech Carnival, Project Display · 2022
 * 🥉 **Bronze Award** — Duke of Edinburgh's International Award · 2023
-* 📜 **MUN Delegate · ECOSOC** — BUP International Model United Nations · 2022
-* 📜 **BBLT33 Leadership Training** — Building Bridges through Leadership Training, BYLC · 2021
+*  **MUN Delegate · ECOSOC** — BUP International Model United Nations · 2022
+*  **BBLT33 Leadership Training** — Building Bridges through Leadership Training, BYLC · 2021
 
 ## Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-mehrab-islam-fahim-2b424830a/)
